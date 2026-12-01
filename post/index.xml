@@ -14,7 +14,21 @@
         
         <guid>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/</guid>
         <description>&lt;h2 id=&#34;项目介绍&#34;&gt;项目介绍
-&lt;/h2&gt;&lt;p&gt;这是一个基于英集芯 IP6557 设计的 140W 快充模块，旨在 12V-24V 输入下实现 Type-C PD 高达 140W 的输出功率。同时使用 STM32F030F4P6 作为下位机，监控电流电压功率以及 MOS 管温度，并控制风扇的转速，使用 UART 与上位机通信。&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;这是一个基于英集芯 IP6557 设计的 140W 快充模块，旨在 12V-24V 输入下实现 Type-C PD 高达 140W 的输出功率。同时使用 STM32F030F4P6 作为下位机，监控电流电压功率以及 MOS 管温度，并控制风扇的转速，使用 UART 与上位机通信。
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-1.jpg&#34;
+	width=&#34;1235&#34;
+	height=&#34;922&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-1_hu_9f75c4975731e490.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-1_hu_d919d5b9e999cab5.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;img-v2.0&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;133&#34;
+		data-flex-basis=&#34;321px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;h2 id=&#34;项目特点&#34;&gt;项目特点
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;高功率输出&lt;/strong&gt;：支持 Type-C PD 输出功率高达 140W，满足高性能设备的充电需求。&lt;/li&gt;
@@ -281,7 +295,55 @@
 &lt;/h3&gt;&lt;h3 id=&#34;3d模型&#34;&gt;3D模型
 &lt;/h3&gt;&lt;h2 id=&#34;设计说明&#34;&gt;设计说明
 &lt;/h2&gt;&lt;h2 id=&#34;照片&#34;&gt;照片
-&lt;/h2&gt;&lt;h2 id=&#34;项目日志&#34;&gt;项目日志
+&lt;/h2&gt;&lt;h2 id=&#34;v21&#34;&gt;v2.1
+&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v1.0-1.jpg&#34;
+	width=&#34;1844&#34;
+	height=&#34;4096&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v1.0-1_hu_61b16fc55fc89632.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v1.0-1_hu_da291afa52723617.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;img-v1.0-1&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;45&#34;
+		data-flex-basis=&#34;108px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h2 id=&#34;v22&#34;&gt;v2.2
+&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-1.jpg&#34;
+	width=&#34;1235&#34;
+	height=&#34;922&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-1_hu_9f75c4975731e490.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-1_hu_d919d5b9e999cab5.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;img-v2.0-1&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;133&#34;
+		data-flex-basis=&#34;321px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-2.jpg&#34;
+	width=&#34;4096&#34;
+	height=&#34;1844&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-2_hu_e09ed7d44bb6fcd9.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v2.0-2_hu_61e74abe7a4145aa.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;img-v2.0-2&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;222&#34;
+		data-flex-basis=&#34;533px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h2 id=&#34;开源地址&#34;&gt;开源地址
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;OSHWHub&lt;/strong&gt;：稍等片刻~&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Github&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/kitten-yyds/140W-Fast-Charging-Board&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;Link&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;项目日志&#34;&gt;项目日志
 &lt;/h2&gt;&lt;h3 id=&#34;v10&#34;&gt;v1.0
 &lt;/h3&gt;&lt;p&gt;&lt;code&gt;2026-02-09&lt;/code&gt;：项目立项，确定芯片方案，开始设计电路板。&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;2026-02-23&lt;/code&gt;：将Gerber文件发送给嘉立创进行 PCB 制作，同时开始按照BOM表采购元器件。&lt;/p&gt;
