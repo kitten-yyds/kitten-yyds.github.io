@@ -853,9 +853,29 @@
   </tbody>
 </table></div>
 <blockquote>
-<p>当温度数据不可靠时，PWM 会被下位机强制设置为 100%，并无法手动设置风扇转速，直到温度数据恢复可靠。</p></blockquote>
+<p>当温度数据不可靠时（比如NTC断线），PWM 会被下位机强制设置为 100%，并无法手动设置风扇转速，直到温度数据恢复可靠。在此期间，命令<code>get fan</code> <code>set fan N</code>都会返回 ok fan 100；<code>set fan auto</code> 仍返回 ok fan auto</p></blockquote>
 <h3 id="cnc-件设计说明">CNC 件设计说明
-</h3><h2 id="照片">照片
+</h3><p>工程使用 Solidworks 2024 设计，<code>140w fast charger board.step</code> 由嘉立创 EDA 平台导出。<code>main.SLDASM</code> 为主装配体文件，<code>shell.SLDPRT</code> 为 CNC 外壳零件文件。文件依赖关系如下：</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">main.SLDASM
+</span></span><span class="line"><span class="cl">└── shell.SLDPRT
+</span></span><span class="line"><span class="cl">└── 140w fast charger board.step
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><code>shell.STEP</code> 文件为 <code>shell.SLDPRT</code> 的 STEP 格式导出文件，可以直接上传至 CNC 加工平台进行加工。</p>
+<p>在设计 CNC 零件时，主要考虑了以下几点：</p>
+<ol>
+<li>CNC 件应当包围着 PCB，避免散热风扇吹到 PCB 与 CNC 件中间，造成灰尘堆积。</li>
+<li>CNC 件与元器件的垂直距离应当 &gt;0.5mm，避免 CNC 件与元器件接触。</li>
+<li>CNC 件散热鳍片应当保证其底部足够厚度，使热量能够有效传导到四周，同时应当注意鳍片的宽度以及间距，避免 CNC 加工困难。</li>
+</ol>
+<h2 id="照片">照片
 </h2><h2 id="v10">v1.0
 </h2><p><img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/img-v1.0-1.jpg"
 	width="1844"
