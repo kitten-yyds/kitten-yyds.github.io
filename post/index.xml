@@ -38,7 +38,129 @@
 &lt;li&gt;其他：超稳的小手，擅长思考的大脑，以及一颗不服输的心~&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;电路板&#34;&gt;电路板
-&lt;/h3&gt;&lt;h3 id=&#34;上位机程序&#34;&gt;上位机程序
+&lt;/h3&gt;&lt;p&gt;电路板建议下单 v2.0 板边。电路板采用四层设计，尺寸为30x75mm，厚度为1.6mm。板材为FR-4，层压结构无要求，可以选择沉金工艺，确认生产稿选项可以选择不需要，可以勾选在指定位置添加图文二维码（文件已有位置），可以参考下图进行下单：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-order.png&#34;
+	width=&#34;850&#34;
+	height=&#34;634&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-order_hu_2539d62a6e926516.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-order_hu_15cdffb86dd15a0a.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-order&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;321px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;BOM表中列出了电路板上使用的所有元器件，包括芯片、电阻、电容、连接器等。建议按照BOM表中的型号和规格进行采购，以确保电路板的正常工作。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-bom.png&#34;
+	width=&#34;791&#34;
+	height=&#34;683&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-bom_hu_4e610109c3649aab.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-bom_hu_f24d7430a035815e.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-bom&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;115&#34;
+		data-flex-basis=&#34;277px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;如果需要 NTC 测温，需要在 BOM 表中添加 NTC 100K 3950，球头直径大小应小于2mm。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;嘉立创提供了焊接辅助工具，可以很快地定位每一个元器件的位置。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-soldering-aid1.png&#34;
+	width=&#34;1920&#34;
+	height=&#34;1032&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-soldering-aid1_hu_92f9e46b1f3bf1dc.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-soldering-aid1_hu_36e30cf754192477.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-soldering-aid1&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;186&#34;
+		data-flex-basis=&#34;446px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-soldering-aid2.png&#34;
+	width=&#34;1920&#34;
+	height=&#34;1032&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-soldering-aid2_hu_42fe938a8a4c78c9.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-soldering-aid2_hu_7777cf96a50a7775.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-soldering-aid2&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;186&#34;
+		data-flex-basis=&#34;446px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;焊接时建议使用热风枪和加热台。焊接过程中需要注意温度控制和静电防护，避免损坏敏感器件。建议使用中温锡膏，铺铜器件可参考热风枪 340-350°C、加热台 300-310°C 的温度范围，部分元器件为塑料件，焊接时需要注意温度控制，避免吹融元器件，建议热风枪 300°C 以下，风速 40% ，具体需要根据锡膏类型、风量、加热时间适当调整。&lt;/p&gt;
+&lt;p&gt;焊接顺序建议：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;焊接较轻的元器件（电阻、电容、电感、二极管等），建议先焊接芯片，再焊接电阻电容（不包括固态高分子电容）小电感。&lt;/li&gt;
+&lt;li&gt;焊接大电感。&lt;/li&gt;
+&lt;li&gt;由于下面的元器件都含有塑料，因此温度需要控制在 300°C 以下，适当加大风扇，但避免吹融元器件。&lt;/li&gt;
+&lt;li&gt;焊接Type-C座子。&lt;/li&gt;
+&lt;li&gt;焊接固态高分子电容。&lt;/li&gt;
+&lt;li&gt;焊接贴片塑料件，如塑料座子，按钮。&lt;/li&gt;
+&lt;li&gt;焊接插件塑料件，如xt30座子。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;如果需要 NTC 测温，应当像图片中一样放置 NTC。
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-ntc-placement.jpg&#34;
+	width=&#34;1920&#34;
+	height=&#34;864&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-ntc-placement_hu_89a7fa510bdb77f7.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-ntc-placement_hu_d29c88ae78e1fa98.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-ntc-placement&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;222&#34;
+		data-flex-basis=&#34;533px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;焊接完成后，可以使用洗板水配合纳米海绵清洁电路板，不要着急上电，需要仔细检查焊点质量，确认没有短路或虚焊。可以使用万用表进行测试，确保电源和地之间没有短路，芯片引脚之间没有短路，并且所有连接都正确。&lt;/p&gt;
+&lt;p&gt;重点检查项目：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Type-C 接口的+5V和GND是否短路
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-check-typec-vout-gnd.png&#34;
+	width=&#34;648&#34;
+	height=&#34;467&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-check-typec-vout-gnd_hu_39cbce04bcffbbec.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-check-typec-vout-gnd_hu_25dfe52f5bc8a3a0.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-check-typec-vout-gnd&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;138&#34;
+		data-flex-basis=&#34;333px&#34;
+	
+&gt;&lt;/li&gt;
+&lt;li&gt;Type-C 接口的DP DN CC1 CC2是否短路
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-check-signals.png&#34;
+	width=&#34;914&#34;
+	height=&#34;722&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-check-signals_hu_fe02b7d85c32842.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/pcb-check-signals_hu_fd1f4bfb08a6318e.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-check-signals&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;126&#34;
+		data-flex-basis=&#34;303px&#34;
+	
+&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;上位机程序&#34;&gt;上位机程序
 &lt;/h3&gt;&lt;h3 id=&#34;下位机程序&#34;&gt;下位机程序
 &lt;/h3&gt;&lt;h3 id=&#34;3d模型&#34;&gt;3D模型
 &lt;/h3&gt;&lt;h2 id=&#34;设计说明&#34;&gt;设计说明
