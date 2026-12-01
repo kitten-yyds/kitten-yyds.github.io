@@ -7,7 +7,40 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
         <copyright>kitten-yyds</copyright>
-        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://kitten-yyds.github.io/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://kitten-yyds.github.io/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>【开源项目】140W 快充模块</title>
+        <link>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/</link>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+        
+        <guid>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/</guid>
+        <description>&lt;h2 id=&#34;项目介绍&#34;&gt;项目介绍
+&lt;/h2&gt;&lt;p&gt;这是一个基于英集芯 IP6557 设计的 140W 快充模块，旨在 12V-24V 输入下实现 Type-C PD 高达 140W 的输出功率。同时使用 STM32F030F4P6 作为下位机，监控电流电压功率以及 MOS 管温度，并控制风扇的转速，使用 UART 与上位机通信。&lt;/p&gt;
+&lt;h2 id=&#34;项目特点&#34;&gt;项目特点
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;高功率输出&lt;/strong&gt;：支持 Type-C PD 输出功率高达 140W，满足高性能设备的充电需求。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;宽输入电压范围&lt;/strong&gt;：适用于 5V-30V 的输入电压范围（高功率需要大于 12V 电压），适配多种电源环境。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;智能温控&lt;/strong&gt;：通过 STM32F030F4P6 监控 MOS 管温度，自动调节风扇转速，确保模块在高功率输出下的稳定运行。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;数据通信&lt;/strong&gt;：使用 UART 与上位机通信，实现实时数据的上传和对下位机风扇的控制。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;开源设计&lt;/strong&gt;：提供完整的 PCB 工程文件，代码源文件以及编译后的二进制文件，3D 模型源文件以及 CNC 加工所需要的 Step 文件，方便用户进行复刻与二次开发。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;开源资料&#34;&gt;开源资料
+&lt;/h2&gt;&lt;p&gt;本项目开源以下资料：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;PCB 工程文件，PCB 原理图，BOM 表，Gerber文件。&lt;/li&gt;
+&lt;li&gt;代码源文件以及编译后的二进制文件。&lt;/li&gt;
+&lt;li&gt;3D 模型源文件以及 CNC 加工所需要的 Step 文件。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;复刻说明&#34;&gt;复刻说明
+&lt;/h2&gt;&lt;p&gt;需要准备的工具：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;焊接工具：热风枪或加热台，电烙铁，焊膏，助焊剂，镊子，放大镜，洗板水，纳米海绵（或其他清洁板子的用品）&lt;/li&gt;
+&lt;li&gt;测试工具：万用表（可选），可调电源（可选），负载仪（可选），示波器（可选），串口调试工具（可选）&lt;/li&gt;
+&lt;li&gt;其他：超稳的小手，擅长思考的大脑，以及一颗不服输的心~&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;还未完成，还请耐心等待后续更新喵&amp;hellip;&amp;hellip;&lt;/p&gt;
+</description>
+        </item>
+        <item>
         <title>【开源项目】RTL-SDR</title>
         <link>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AErtl-sdr/</link>
         <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
