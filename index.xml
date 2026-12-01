@@ -37,6 +37,28 @@
 &lt;li&gt;测试工具：万用表（可选），可调电源（可选），负载仪（可选），示波器（可选），串口调试工具（可选）&lt;/li&gt;
 &lt;li&gt;其他：超稳的小手，擅长思考的大脑，以及一颗不服输的心~&lt;/li&gt;
 &lt;/ul&gt;
+&lt;h3 id=&#34;电路板&#34;&gt;电路板
+&lt;/h3&gt;&lt;h3 id=&#34;上位机程序&#34;&gt;上位机程序
+&lt;/h3&gt;&lt;h3 id=&#34;下位机程序&#34;&gt;下位机程序
+&lt;/h3&gt;&lt;h3 id=&#34;3d模型&#34;&gt;3D模型
+&lt;/h3&gt;&lt;h2 id=&#34;设计说明&#34;&gt;设计说明
+&lt;/h2&gt;&lt;h2 id=&#34;照片&#34;&gt;照片
+&lt;/h2&gt;&lt;h2 id=&#34;项目日志&#34;&gt;项目日志
+&lt;/h2&gt;&lt;h3 id=&#34;v10&#34;&gt;v1.0
+&lt;/h3&gt;&lt;p&gt;&lt;code&gt;2026-02-09&lt;/code&gt;：项目立项，确定芯片方案，开始设计电路板。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-02-23&lt;/code&gt;：将Gerber文件发送给嘉立创进行 PCB 制作，同时开始按照BOM表采购元器件。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-03-01&lt;/code&gt;：收到 PCB，开始手工焊接。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-xx-xx&lt;/code&gt;：28V 快充诱骗成功，但发现在 100W 左右输出降压，通过查询资料，发现输入采样电阻过大，限制了最大功率，后通过叠加电阻减少了输入采样电阻，最终实现了 140W 快充输出。&lt;/p&gt;
+&lt;h3 id=&#34;v20&#34;&gt;v2.0
+&lt;/h3&gt;&lt;p&gt;&lt;code&gt;2026-10-xx&lt;/code&gt;：项目 v2.0 版本立项，计划在原有的基础上减少占用面积，增加单片机作为下位机，优化散热设计。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-10-15&lt;/code&gt;：将Gerber文件发送给嘉立创进行 PCB 制作，由于抽到了 SMT 券，部分电容等器件由嘉立创贴片，其他器件仍然手工焊接。同时开始按照BOM表采购元器件。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-10-21&lt;/code&gt;：收到 PCB，手工焊接一块，并测试 100W 快充输出，发现输出功率稳定，但温度较高。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-21&lt;/code&gt;：开始设计 CNC 散热外壳，并尝试减少打样成本。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-25&lt;/code&gt;：雇用 QWen 大小姐编写 STM32F030F4P6 下位机程序，使用 UART 对下位机进行下载程序调试。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-23&lt;/code&gt;：将 Step 文件发送给铨洲进行 CNC 打样，花费 31.8 元。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-29&lt;/code&gt;：收到 CNC 外壳，安装完成后测试。雇用 GPT 大小姐编写上位机程序，使用 CH340 转 USB 与下位机进行通信，测试成功。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-30&lt;/code&gt;：意外找到了一根 E-Marker 的线，开始 140W 快充测试，输出功率稳定，在未加风扇的情况下，温度在 120°C 左右，效率在 84% 与 85% 之间。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-12-01&lt;/code&gt;：整理资料，准备发布。&lt;/p&gt;
 &lt;p&gt;还未完成，还请耐心等待后续更新喵&amp;hellip;&amp;hellip;&lt;/p&gt;
 </description>
         </item>
