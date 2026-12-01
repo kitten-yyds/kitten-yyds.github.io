@@ -283,8 +283,13 @@
       <ol>
         <li><a href="#电路板">电路板</a></li>
         <li><a href="#下位机程序">下位机程序</a></li>
-        <li><a href="#上位机程序">上位机程序</a></li>
-        <li><a href="#3d模型">3D模型</a></li>
+        <li><a href="#上位机程序">上位机程序</a>
+          <ol>
+            <li><a href="#exe推荐无需安装任何环境">EXE（推荐，无需安装任何环境）</a></li>
+            <li><a href="#运行-python-源码适合非-windows-用户">运行 Python 源码（适合非 Windows 用户）</a></li>
+          </ol>
+        </li>
+        <li><a href="#cnc-散热外壳">CNC 散热外壳</a></li>
       </ol>
     </li>
     <li><a href="#设计说明">设计说明</a></li>
@@ -565,7 +570,7 @@
   </tbody>
 </table></div>
 <blockquote>
-<p>注意：在 XT30 接了电源的情况下请断开 <code>+ &lt;-&gt; 5V</code>，避免烧毁 CH340 与 电脑！在烧录阶段不建议使用 XT30 对电路板供电！只使用 CH340 的 5V 对电 PCB 供电即可。</p></blockquote>
+<p>注意：在 XT30 接了电源的情况下务必断开 <code>+ &lt;-&gt; 5V</code>，避免烧毁 CH340 与 电脑！在烧录阶段不建议使用 XT30 对电路板供电！只使用 CH340 的 5V 对电 PCB 供电即可。</p></blockquote>
 </li>
 <li>确认好 <code>步骤3</code> 按照要求接线后，将 CH340 插入电脑中，打开 STM32CubeProgrammer，准备对其进行烧录。</li>
 <li>先按住 PCB 的 BOOT 按钮，按 RST 按钮，松开 RST 按钮，再松开 BOOT按钮，让 STM32 进入烧录模式。</li>
@@ -646,7 +651,76 @@
 <li>断开 PCB 与 CH340 的任何连线，烧录完成</li>
 </ol>
 <h3 id="上位机程序">上位机程序
-</h3><h3 id="3d模型">3D模型
+</h3><p>上位机为单文件网页应用：后台通过串口轮询下位机，网页实时显示电压/电流/温度、历史曲线与协议日志。提供两种使用方式，任选其一：</p>
+<h4 id="exe推荐无需安装任何环境">EXE（推荐，无需安装任何环境）
+</h4><ol>
+<li>用 USB 转串口连接电路板：
+<div class="table-wrapper"><table>
+  <thead>
+      <tr>
+          <th>PCB</th>
+          <th>CH340</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>+</td>
+          <td>不接！</td>
+      </tr>
+      <tr>
+          <td>TX</td>
+          <td>RX</td>
+      </tr>
+      <tr>
+          <td>RX</td>
+          <td>TX</td>
+      </tr>
+      <tr>
+          <td>GND</td>
+          <td>GND</td>
+      </tr>
+  </tbody>
+</table></div>
+<blockquote>
+<p>注意：在 XT30 接了电源的情况下务必断开 <code>+ &lt;-&gt; 5V</code>，避免烧毁 CH340 与 电脑！</p></blockquote>
+</li>
+<li>检查 <code>步骤1</code> 的连线， 将 USB 转串口连接至电脑。</li>
+<li>双击运行140w_fast_charging_web.exe，浏览器会自动打开 http://127.0.0.1。</li>
+<li>在页面上选择对应串口（如 COM21）并点击&quot;打开&quot;，即可看到实时数据。</li>
+</ol>
+<blockquote>
+<p>注意：程序默认监听 80 端口，若被占用或被安全软件拦截，可用命令行指定端口，例如：<code>140w_fast_charging_web.exe --http 8080</code>。</p></blockquote>
+<h4 id="运行-python-源码适合非-windows-用户">运行 Python 源码（适合非 Windows 用户）
+</h4><p>环境要求：Python 3.8+，唯一第三方依赖 pyserial。</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">pip install -r requirements.txt
+</span></span></code></pre></td></tr></table>
+</div>
+</div><ol>
+<li>参考 EXE 的 <code>步骤1</code> <code>步骤2</code></li>
+<li>通过 <code>python 140w_fast_charging_web.py</code> 运行，浏览器会自动打开 http://127.0.0.1</li>
+</ol>
+<blockquote>
+<p>程序默认监听 80 端口，若被占用或被安全软件拦截，可用命令行指定端口，例如：<code>140w_fast_charging_web.py --http 8080</code>.</p></blockquote>
+<p><img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/software-ui.png"
+	width="1914"
+	height="992"
+	srcset="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/software-ui_hu_be1aece1b5cec959.png 480w, /p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE140w-%E5%BF%AB%E5%85%85%E6%A8%A1%E5%9D%97/software-ui_hu_f571673be70cc751.png 1024w"
+	loading="lazy"
+	
+		alt="software-ui"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="192"
+		data-flex-basis="463px"
+	
+></p>
+<h3 id="cnc-散热外壳">CNC 散热外壳
 </h3><h2 id="设计说明">设计说明
 </h2><h2 id="照片">照片
 </h2><h2 id="v21">v2.1
