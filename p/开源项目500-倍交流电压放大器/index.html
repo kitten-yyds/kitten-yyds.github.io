@@ -391,16 +391,21 @@
 <h2 id="设计说明">设计说明
 </h2><h3 id="芯片选型">芯片选型
 </h3><p>首先我要计算我的放大倍器的倍率，在这里我采用 2 级放大的方式来实现，第 1 级放大倍率为 $ A_{v1} = 25 $，第 2 级方法倍率为 $ A_{v2} = 20 $，那么总的放大倍率 $ A_{total} $ 为：</p>
-<p>$ A_{total} = A_{v1} A_{v2} = 25 * 20 = 500 $</p>
-<p>接着我们计算 $ GBW $（增益带宽积），$ GBW $ 公式：</p>
-<p>$ GBW = A_v f $</p>
-<p>在这里由于我们使用同一个型号的运算放大器（下文简称运放），因此我们选用放大倍率最大的第一级来计算 GBW：</p>
-<p>$ GBW = 25 * 100KHz = 2.5MHz $。</p>
-<p>然后我们计算 $ SR $（压摆率），$ SR $ 公式：</p>
-<p>$ SR = 2 π f V_{out} $</p>
-<p>其中$ f $为频率，$ Vout $ 为输出电压。在本设计中，我们以最极端的情况来取值，即$ f = 100KHz $，$ Vout = 15V $，那么 $ SR $ 为：</p>
-<p>$ SR = 2 π * 100KHz * 15V = 9.42V/ \mu s $</p>
-<p>这里以以上计算结果的 2 倍作为运放的选择最低标准，最终我选择了 <code>OPA1656</code> 作为本项目的运放芯片，<code>OPA1656</code> 的 $ GBW $ 为 $ 53MHz $，$ SR $ 为 $ 24V/\mu s $，完全满足本项目的要求。
+$$
+A_{total} = A_{v1} A_{v2} = 25 * 20 = 500
+$$<p>接着我们计算 $ GBW $（增益带宽积），$ GBW $ 公式：</p>
+$$
+GBW = A_v f
+$$<p>在这里由于我们使用同一个型号的运算放大器（下文简称运放），因此我们选用放大倍率最大的第一级来计算 GBW：</p>
+$$
+GBW = 25 * 100KHz = 2.5MHz
+$$<p>然后我们计算 $ SR $（压摆率），$ SR $ 公式：</p>
+$$
+SR = 2 π f V_{out}
+$$<p>其中$ f $为频率，$ Vout $ 为输出电压。在本设计中，我们以最极端的情况来取值，即$ f = 100KHz $，$ Vout = 15V $，那么 $ SR $ 为：</p>
+$$
+SR = 2 π * 100KHz * 15V = 9.42V/ \mu s
+$$<p>这里以以上计算结果的 2 倍作为运放的选择最低标准，最终我选择了 <code>OPA1656</code> 作为本项目的运放芯片，<code>OPA1656</code> 的 $ GBW $ 为 $ 53MHz $，$ SR $ 为 $ 24V/\mu s $，完全满足本项目的要求。
 <img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response.png"
 	width="2284"
 	height="248"
@@ -434,13 +439,71 @@
 <h4 id="放大倍率的计算">放大倍率的计算
 </h4><p>这里我使用的是同向放大器的方式来实现放大，本人不信任“虚短虚断”这一理论，因此我将从最基础的放大电路进行推导放大倍率的计算公式。</p>
 <p>我们都知道理想运放有如下公式：</p>
+$$
+V_{out} = 
+\begin{cases}
+V_{+} && \Delta V > \frac{V_{+}-V_{-}}{2A} \\
+A \Delta V + \frac{V_{+}+V_{-}}{2} && \lvert \Delta V \rvert \le \frac{V_{+}-V_{-}}{2A} \\
+V_{-} && \Delta V < -\frac{V_{+}-V_{-}}{2A}
+\end{cases}
+$$<p><img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/differential-input-voltage-vs-output-voltage.png"
+	width="1512"
+	height="954"
+	srcset="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/differential-input-voltage-vs-output-voltage_hu_95a65fdb6561808d.png 480w, /p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/differential-input-voltage-vs-output-voltage_hu_714a502e47a75080.png 1024w"
+	loading="lazy"
+	
+		alt="differential-input-voltage-vs-output-voltage"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="158"
+		data-flex-basis="380px"
+	
+></p>
+<p>公式中 $ V_{+} $ 和 $ V_{-} $ 分别为运放的电源正电压和负电压，$ A $ 为运放的开环增益，$ \Delta V $ 为运放的同相端和反相端的电压差，也就是 $V_{p} - V_{n} $，$ V_{out} $ 为运放的输出电压。</p>
+<p>由于 $ A $ 非常大，因此实际倾斜的范围非常小，但是我们实际上放大信号就是需要让输入电压差在这个范围内，因此我们需要用点手段让他落在这个范围内。因此我们引入反馈这个概念。</p>
+<p>由于我希望输入的信号与输出的信号同相，因此我选择了同相放大器的方式来实现放大。在这里，我们 $ V_{+} = -V_{-} $，下图为同相放大器的电路图：</p>
+<p><img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/non-inverting-amplifier.png"
+	width="1440"
+	height="900"
+	srcset="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/non-inverting-amplifier_hu_210b0041f5104164.png 480w, /p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/non-inverting-amplifier_hu_250020a5c2fc7cec.png 1024w"
+	loading="lazy"
+	
+		alt="non-inverting-amplifier"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="160"
+		data-flex-basis="384px"
+	
+></p>
+<p>通过分析该图，我们可以列出公式：</p>
+$$
+\begin{cases}
+\Delta V = V_{in} - V_{fb} \\
+V_{fb} = V_{out} \times \frac{R_2}{R_1 + R_2} \\
+A \Delta V = V_{out}
+\end{cases}
+$$<p>化简得到：</p>
+$$
+V_{out} = \frac{V_{in}}{\frac{R_2}{R_1 + R_2} + \frac{1}{A}}
+$$<p>由于理想运放的开环增益 $ A $ 非常大，可以理解成 $ A \to \infty $，因此可以得到：</p>
+$$
+V_{out} = \lim_{A \to \infty} \frac{V_{in}}{\frac{R_2}{R_1 + R_2} + \frac{1}{A}} = V_{in} \times (1 + \frac{R_1}{R_2})
+$$<p>在实际的工程中，运放的开环增益是有限的，以本文使用的 OPA1656 为例，查阅数据手册可知，其典型开环增益高达 134 dB，换算一下：</p>
+$$
+A = 10^{\frac{134}{20}} \approx 50000
+$$<p>将这个真实的 $ A $ 代回我们刚才推导的公式中：</p>
+$$
+V_{out} = \frac{V_{in}}{\frac{R_2}{R_1+R_2} + \frac{1}{5 \times 10^6}}
+$$<p>此时 $ \frac{1}{A} $ 的值非常小，在计算闭环增益时，它带来的误差不到千万分之一，因此可以近似认为 $ A \to \infty $。</p>
 <h2 id="实验方法与结果">实验方法与结果
 </h2><p>敲键盘中，敬请期待~</p>
 <h2 id="照片">照片
 </h2><p>敲键盘中，敬请期待~</p>
 <h2 id="开源地址">开源地址
-</h2><p><strong>Oshwhub</strong>：还没发布，敬请期待~
-<strong>Github</strong>：还没发布，敬请期待~</p>
+</h2><p><strong>Oshwhub</strong>：还没发布，敬请期待~</p>
+<p><strong>Github</strong>：还没发布，敬请期待~</p>
 <h2 id="项目日志">项目日志
 </h2><p>敲键盘中，敬请期待~</p>
 <h2 id="设计着">设计着

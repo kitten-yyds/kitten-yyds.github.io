@@ -35,16 +35,21 @@
 &lt;h2 id=&#34;设计说明&#34;&gt;设计说明
 &lt;/h2&gt;&lt;h3 id=&#34;芯片选型&#34;&gt;芯片选型
 &lt;/h3&gt;&lt;p&gt;首先我要计算我的放大倍器的倍率，在这里我采用 2 级放大的方式来实现，第 1 级放大倍率为 $ A_{v1} = 25 $，第 2 级方法倍率为 $ A_{v2} = 20 $，那么总的放大倍率 $ A_{total} $ 为：&lt;/p&gt;
-&lt;p&gt;$ A_{total} = A_{v1} A_{v2} = 25 * 20 = 500 $&lt;/p&gt;
-&lt;p&gt;接着我们计算 $ GBW $（增益带宽积），$ GBW $ 公式：&lt;/p&gt;
-&lt;p&gt;$ GBW = A_v f $&lt;/p&gt;
-&lt;p&gt;在这里由于我们使用同一个型号的运算放大器（下文简称运放），因此我们选用放大倍率最大的第一级来计算 GBW：&lt;/p&gt;
-&lt;p&gt;$ GBW = 25 * 100KHz = 2.5MHz $。&lt;/p&gt;
-&lt;p&gt;然后我们计算 $ SR $（压摆率），$ SR $ 公式：&lt;/p&gt;
-&lt;p&gt;$ SR = 2 π f V_{out} $&lt;/p&gt;
-&lt;p&gt;其中$ f $为频率，$ Vout $ 为输出电压。在本设计中，我们以最极端的情况来取值，即$ f = 100KHz $，$ Vout = 15V $，那么 $ SR $ 为：&lt;/p&gt;
-&lt;p&gt;$ SR = 2 π * 100KHz * 15V = 9.42V/ \mu s $&lt;/p&gt;
-&lt;p&gt;这里以以上计算结果的 2 倍作为运放的选择最低标准，最终我选择了 &lt;code&gt;OPA1656&lt;/code&gt; 作为本项目的运放芯片，&lt;code&gt;OPA1656&lt;/code&gt; 的 $ GBW $ 为 $ 53MHz $，$ SR $ 为 $ 24V/\mu s $，完全满足本项目的要求。
+$$
+A_{total} = A_{v1} A_{v2} = 25 * 20 = 500
+$$&lt;p&gt;接着我们计算 $ GBW $（增益带宽积），$ GBW $ 公式：&lt;/p&gt;
+$$
+GBW = A_v f
+$$&lt;p&gt;在这里由于我们使用同一个型号的运算放大器（下文简称运放），因此我们选用放大倍率最大的第一级来计算 GBW：&lt;/p&gt;
+$$
+GBW = 25 * 100KHz = 2.5MHz
+$$&lt;p&gt;然后我们计算 $ SR $（压摆率），$ SR $ 公式：&lt;/p&gt;
+$$
+SR = 2 π f V_{out}
+$$&lt;p&gt;其中$ f $为频率，$ Vout $ 为输出电压。在本设计中，我们以最极端的情况来取值，即$ f = 100KHz $，$ Vout = 15V $，那么 $ SR $ 为：&lt;/p&gt;
+$$
+SR = 2 π * 100KHz * 15V = 9.42V/ \mu s
+$$&lt;p&gt;这里以以上计算结果的 2 倍作为运放的选择最低标准，最终我选择了 &lt;code&gt;OPA1656&lt;/code&gt; 作为本项目的运放芯片，&lt;code&gt;OPA1656&lt;/code&gt; 的 $ GBW $ 为 $ 53MHz $，$ SR $ 为 $ 24V/\mu s $，完全满足本项目的要求。
 &lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response.png&#34;
 	width=&#34;2284&#34;
 	height=&#34;248&#34;
@@ -78,13 +83,71 @@
 &lt;h4 id=&#34;放大倍率的计算&#34;&gt;放大倍率的计算
 &lt;/h4&gt;&lt;p&gt;这里我使用的是同向放大器的方式来实现放大，本人不信任“虚短虚断”这一理论，因此我将从最基础的放大电路进行推导放大倍率的计算公式。&lt;/p&gt;
 &lt;p&gt;我们都知道理想运放有如下公式：&lt;/p&gt;
+$$
+V_{out} = 
+\begin{cases}
+V_{+} &amp;&amp; \Delta V &gt; \frac{V_{+}-V_{-}}{2A} \\
+A \Delta V + \frac{V_{+}+V_{-}}{2} &amp;&amp; \lvert \Delta V \rvert \le \frac{V_{+}-V_{-}}{2A} \\
+V_{-} &amp;&amp; \Delta V &lt; -\frac{V_{+}-V_{-}}{2A}
+\end{cases}
+$$&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/differential-input-voltage-vs-output-voltage.png&#34;
+	width=&#34;1512&#34;
+	height=&#34;954&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/differential-input-voltage-vs-output-voltage_hu_95a65fdb6561808d.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/differential-input-voltage-vs-output-voltage_hu_714a502e47a75080.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;differential-input-voltage-vs-output-voltage&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;158&#34;
+		data-flex-basis=&#34;380px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;公式中 $ V_{+} $ 和 $ V_{-} $ 分别为运放的电源正电压和负电压，$ A $ 为运放的开环增益，$ \Delta V $ 为运放的同相端和反相端的电压差，也就是 $V_{p} - V_{n} $，$ V_{out} $ 为运放的输出电压。&lt;/p&gt;
+&lt;p&gt;由于 $ A $ 非常大，因此实际倾斜的范围非常小，但是我们实际上放大信号就是需要让输入电压差在这个范围内，因此我们需要用点手段让他落在这个范围内。因此我们引入反馈这个概念。&lt;/p&gt;
+&lt;p&gt;由于我希望输入的信号与输出的信号同相，因此我选择了同相放大器的方式来实现放大。在这里，我们 $ V_{+} = -V_{-} $，下图为同相放大器的电路图：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/non-inverting-amplifier.png&#34;
+	width=&#34;1440&#34;
+	height=&#34;900&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/non-inverting-amplifier_hu_210b0041f5104164.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/non-inverting-amplifier_hu_250020a5c2fc7cec.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;non-inverting-amplifier&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;160&#34;
+		data-flex-basis=&#34;384px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;通过分析该图，我们可以列出公式：&lt;/p&gt;
+$$
+\begin{cases}
+\Delta V = V_{in} - V_{fb} \\
+V_{fb} = V_{out} \times \frac{R_2}{R_1 + R_2} \\
+A \Delta V = V_{out}
+\end{cases}
+$$&lt;p&gt;化简得到：&lt;/p&gt;
+$$
+V_{out} = \frac{V_{in}}{\frac{R_2}{R_1 + R_2} + \frac{1}{A}}
+$$&lt;p&gt;由于理想运放的开环增益 $ A $ 非常大，可以理解成 $ A \to \infty $，因此可以得到：&lt;/p&gt;
+$$
+V_{out} = \lim_{A \to \infty} \frac{V_{in}}{\frac{R_2}{R_1 + R_2} + \frac{1}{A}} = V_{in} \times (1 + \frac{R_1}{R_2})
+$$&lt;p&gt;在实际的工程中，运放的开环增益是有限的，以本文使用的 OPA1656 为例，查阅数据手册可知，其典型开环增益高达 134 dB，换算一下：&lt;/p&gt;
+$$
+A = 10^{\frac{134}{20}} \approx 50000
+$$&lt;p&gt;将这个真实的 $ A $ 代回我们刚才推导的公式中：&lt;/p&gt;
+$$
+V_{out} = \frac{V_{in}}{\frac{R_2}{R_1+R_2} + \frac{1}{5 \times 10^6}}
+$$&lt;p&gt;此时 $ \frac{1}{A} $ 的值非常小，在计算闭环增益时，它带来的误差不到千万分之一，因此可以近似认为 $ A \to \infty $。&lt;/p&gt;
 &lt;h2 id=&#34;实验方法与结果&#34;&gt;实验方法与结果
 &lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;照片&#34;&gt;照片
 &lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;开源地址&#34;&gt;开源地址
-&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Oshwhub&lt;/strong&gt;：还没发布，敬请期待~
-&lt;strong&gt;Github&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Oshwhub&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Github&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;项目日志&#34;&gt;项目日志
 &lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;设计着&#34;&gt;设计着
