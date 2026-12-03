@@ -8,11 +8,11 @@
         <language>zh-cn</language>
         <copyright>kitten-yyds</copyright>
         <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://kitten-yyds.github.io/index.xml" rel="self" type="application/rss+xml" /><item>
-        <title>【开源项目】500倍交流电压放大器</title>
-        <link>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/</link>
+        <title>【开源项目】500 倍交流电压放大器</title>
+        <link>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/</link>
         <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
         
-        <guid>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/</guid>
+        <guid>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/</guid>
         <description>&lt;h2 id=&#34;项目介绍&#34;&gt;项目介绍
 &lt;/h2&gt;&lt;p&gt;项目的建立嘛，是因为学校的模拟电路课设。虽然仿真多少能够模拟电路的状态，但是我认为实践是检验真理的唯一标准，所以我决定自己动手做一个交流电压放大器。这个项目的目标是设计一个能够将输入的交流电压信号放大 500 倍的放大器，要求在 100Hz-100KHz 范围内工作，输入电阻 &amp;gt;= 50K，输出电阻 &amp;lt;= 1K。&lt;/p&gt;
 &lt;h2 id=&#34;开源资料&#34;&gt;开源资料
@@ -38,17 +38,17 @@
 &lt;p&gt;$ A_{total} = A_{v1} A_{v2} = 25 * 20 = 500 $&lt;/p&gt;
 &lt;p&gt;接着我们计算 $ GBW $（增益带宽积），$ GBW $ 公式：&lt;/p&gt;
 &lt;p&gt;$ GBW = A_v f $&lt;/p&gt;
-&lt;p&gt;在这里由于我们使用一个型号的运放，因此我们选用放大倍率最大的第一级来计算 GBW：&lt;/p&gt;
+&lt;p&gt;在这里由于我们使用同一个型号的运算放大器（下文简称运放），因此我们选用放大倍率最大的第一级来计算 GBW：&lt;/p&gt;
 &lt;p&gt;$ GBW = 25 * 100KHz = 2.5MHz $。&lt;/p&gt;
 &lt;p&gt;然后我们计算 $ SR $（压摆率），$ SR $ 公式：&lt;/p&gt;
 &lt;p&gt;$ SR = 2 π f V_{out} $&lt;/p&gt;
 &lt;p&gt;其中$ f $为频率，$ Vout $ 为输出电压。在本设计中，我们以最极端的情况来取值，即$ f = 100KHz $，$ Vout = 15V $，那么 $ SR $ 为：&lt;/p&gt;
 &lt;p&gt;$ SR = 2 π * 100KHz * 15V = 9.42V/ \mu s $&lt;/p&gt;
 &lt;p&gt;这里以以上计算结果的 2 倍作为运放的选择最低标准，最终我选择了 &lt;code&gt;OPA1656&lt;/code&gt; 作为本项目的运放芯片，&lt;code&gt;OPA1656&lt;/code&gt; 的 $ GBW $ 为 $ 53MHz $，$ SR $ 为 $ 24V/\mu s $，完全满足本项目的要求。
-&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response.png&#34;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response.png&#34;
 	width=&#34;2284&#34;
 	height=&#34;248&#34;
-	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response_hu_2f34d51cc07f5e8f.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response_hu_719e408e1a000ca5.png 1024w&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response_hu_2f34d51cc07f5e8f.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/amplifier-datasheet-frequency-response_hu_719e408e1a000ca5.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;amplifier-datasheet-frequency-response&#34;
@@ -62,7 +62,22 @@
 &lt;p&gt;参考资料：&lt;a class=&#34;link&#34; href=&#34;https://www.ti.com/cn/lit/ds/symlink/opa1656.pdf&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;OPA1656 Datasheet&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id=&#34;原理图设计&#34;&gt;原理图设计
-&lt;/h3&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;原理图设计中，使用上述计算的放大倍率来设计两级放大电路，原理图应该干净整洁明了。
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/pcb-ac-voltage-amplifier-sch.svg&#34;
+	
+	
+	
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-ac-voltage-amplifier-sch&#34;
+	
+	
+&gt;&lt;/p&gt;
+&lt;h4 id=&#34;运放原理图&#34;&gt;运放原理图
+&lt;/h4&gt;&lt;p&gt;运放主要由两大部分组成，一是电源，二是信号处理部分。电源部分主要为运放提供输出电压所需的电源，信号处理部分主要是对输入的交流电压信号进行放大处理。由于 OPA1656IDR 在芯片内部集成 2 个运放，并共用同一电源，因此原理图中，我将其分为 3 个部分，分别是电源部分，运放 A， 运放 B。同时形状使用课本中常用的运放符号，方便理解。&lt;/p&gt;
+&lt;h4 id=&#34;放大倍率的计算&#34;&gt;放大倍率的计算
+&lt;/h4&gt;&lt;p&gt;这里我使用的是同向放大器的方式来实现放大，本人不信任“虚短虚断”这一理论，因此我将从最基础的放大电路进行推导放大倍率的计算公式。&lt;/p&gt;
+&lt;p&gt;我们都知道理想运放有如下公式：&lt;/p&gt;
 &lt;h2 id=&#34;实验方法与结果&#34;&gt;实验方法与结果
 &lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;照片&#34;&gt;照片
@@ -73,7 +88,7 @@
 &lt;h2 id=&#34;项目日志&#34;&gt;项目日志
 &lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;设计着&#34;&gt;设计着
-&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/kitten-yyds-background-path.svg&#34;
+&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/kitten-yyds-background-path.svg&#34;
 	
 	
 	
