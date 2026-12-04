@@ -248,6 +248,53 @@ $$&lt;p&gt;因此，在相同电容容值的情况下，频率越低，电容的
 $$
 Z_{C} = \frac{1}{2 \pi \times 100Hz \times 10uF} = 159.15 \Omega
 $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因此 10µF 有充足余量。&lt;/p&gt;
+&lt;h4 id=&#34;电位器&#34;&gt;电位器
+&lt;/h4&gt;&lt;p&gt;理论上，放大器只需要 4 个固定大小的电阻就可以实现 500 倍的放大，但是在实际中，电阻的阻值一定会存在误差，因此我在设计中加入了电位器来调节放大倍率。电位器的阻值选择为 2K ，可以使其在 1K 附近进行微调，来弥补电阻的误差。同时为了电路面积的紧凑，我选择使用 3x3 封装的电位器。&lt;/p&gt;
+&lt;h4 id=&#34;测试环&#34;&gt;测试环
+&lt;/h4&gt;&lt;p&gt;由于该板子为模电实验板，应当在板子上设计测试环方便测试，同时为了方便调试，每一个信号的测试环都应当有一个对应的地环，方便示波器探头接地。在这里，TP1-TP4 分别用于验证隔直、一级放大、二级放大和电压跟随器的输出，TP5-TP8 均为信号测试环对应的地环。&lt;/p&gt;
+&lt;h3 id=&#34;sma-接口设计&#34;&gt;SMA 接口设计
+&lt;/h3&gt;&lt;p&gt;输入输出接口采用 SMA 座子。SMA 的外壳整圈接地，配合屏蔽同轴线使用，抗干扰能力强——这一点对 500 倍放大器尤为重要，输入端混入的微小干扰都会被放大 500 倍。信号发生器与示波器通常为 BNC 接口，因此需要额外购买 BNC 转 SMA 的转接头（或直接使用 BNC-SMA 同轴线）。螺纹锁紧的连接牢固可靠，也让板子在实验时更加整洁。&lt;/p&gt;
+&lt;p&gt;需要注意的是，本项目工作在 100KHz 频段，走线尺寸远小于波长，并不存在射频意义上的阻抗匹配问题，SMA 在这里仅作为带屏蔽的可靠连接器使用。因此输入输出均不应加 50R 端接：输入端并联 50R 会使输入电阻从 100K 骤降至约 50R，直接违反指标要求。测量时信号发生器与示波器均应使用高阻（1M）模式。&lt;/p&gt;
+&lt;h3 id=&#34;layout-设计&#34;&gt;Layout 设计
+&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/pcb-ac-voltage-amplifier-top.png&#34;
+	width=&#34;2160&#34;
+	height=&#34;693&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/pcb-ac-voltage-amplifier-top_hu_6258c084be9035c1.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/pcb-ac-voltage-amplifier-top_hu_ba81e9005502a2bc.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-ac-voltage-amplifier-top&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;311&#34;
+		data-flex-basis=&#34;748px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/pcb-ac-voltage-amplifier-bottom.png&#34;
+	width=&#34;2160&#34;
+	height=&#34;693&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/pcb-ac-voltage-amplifier-bottom_hu_2feb572ce8a00e64.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/pcb-ac-voltage-amplifier-bottom_hu_7a9992d192b91a34.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;pcb-ac-voltage-amplifier-bottom&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;311&#34;
+		data-flex-basis=&#34;748px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;电路板 Layout 要求主要有以下几点：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;电路板使用 2 层板设计，1.6mm 厚度，1oz 铜厚，均为嘉立创默认工艺，无额外成本。&lt;/li&gt;
+&lt;li&gt;元器件要求全部放于顶层，方便焊接与调试。&lt;/li&gt;
+&lt;li&gt;走线优先走顶层，减少底层走线，尽可能保证底层地平面的完整。底层走线会在地平面上开出缝隙，若顶层信号跨越缝隙，回流电流将被迫绕行、环路面积增大，因此布线时应让底层走线尽量与信号流向平行，从源头避免跨缝。&lt;/li&gt;
+&lt;li&gt;若跨缝实在无法避免，则在跨缝点两侧就近放置 GND 过孔，并在顶层用短线将两孔连接，为回流电流搭桥（L2 → L1 → L2），使其仍能紧贴信号线完成回流。注意过孔本身跨不过缝隙，真正搭桥的是顶层那根连线，且桥必须紧贴跨缝点才有效。&lt;/li&gt;
+&lt;li&gt;信号线使用 10 mil 走线，电源线使用 20 mil 走线——运放供电电流仅 mA 级，余量充足。退耦电容应当尽量靠近运放的电源引脚，并就近过孔接入底层地平面，保证电源的稳定性。&lt;/li&gt;
+&lt;li&gt;板子上应打足够的缝合孔，将 L1 和 L2 的 GND 铜皮连接起来，缩短层间回流路径、降低地平面阻抗；板边缘的缝合孔还能抑制边缘辐射。&lt;/li&gt;
+&lt;li&gt;信号链按&amp;quot;输入 → 一级放大 → 二级放大 → 电压跟随器 → 输出&amp;quot;从左到右单向排布，输入与输出分列板子两端。&lt;/li&gt;
+&lt;li&gt;板子上应留有清晰的丝印标注（信号名、测试点、电源极性），方便调试和测试。&lt;/li&gt;
+&lt;/ul&gt;
 &lt;h2 id=&#34;实验方法与结果&#34;&gt;实验方法与结果
 &lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;照片&#34;&gt;照片
