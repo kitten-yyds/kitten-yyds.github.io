@@ -474,6 +474,178 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 &lt;li&gt;1MHz 下所有测量点波形均明显失真，无法建立线性参考，故不报告压缩点。失真主因是压摆率：1MHz、10Vpp 正弦所需斜率约 31V/µs，已超过 OPA1656 的 24V/µs，正弦被削成斜坡——选型一节的 SR 公式在此反面应验。&lt;/li&gt;
 &lt;li&gt;注意削顶波形的基波等效幅度（80mVpp 时约 34.4Vpp）大于实际摆幅（约 30.4Vpp），两者不能混用。图中残差为拟合残差，包含噪声与量化，不是 THD。&lt;/li&gt;
 &lt;/ol&gt;
+&lt;h3 id=&#34;示波器截图&#34;&gt;示波器截图
+&lt;/h3&gt;&lt;h4 id=&#34;100hz&#34;&gt;100Hz
+&lt;/h4&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/sine_100Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/sine_100Hz_20mVpp_hu_3fac4a4b7d785a1f.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/sine_100Hz_20mVpp_hu_b39aaf5839f7c275.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;100Hz-sin-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/square_100Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/square_100Hz_20mVpp_hu_71904dcffd99badd.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/square_100Hz_20mVpp_hu_7167892cb2d3f346.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;100Hz-square-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/triangle_100Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/triangle_100Hz_20mVpp_hu_314e8453e59fbb9c.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100Hz/triangle_100Hz_20mVpp_hu_ec9e5d10061099c3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;100Hz-triangle-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h4 id=&#34;1khz&#34;&gt;1KHz
+&lt;/h4&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_20mVpp_hu_ae080a58580f4348.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_20mVpp_hu_ba768389d0218c4e.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1KHz-sin-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/square_100000Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/square_100000Hz_20mVpp_hu_c4f5c5f235c8e3fc.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/square_100000Hz_20mVpp_hu_ea4a039d315d126.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1KHz-square-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/triangle_100000Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/triangle_100000Hz_20mVpp_hu_4a7091d73aecf375.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/triangle_100000Hz_20mVpp_hu_b40472db478fa3e1.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1KHz-triangle-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_65mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_65mVpp_hu_985cf6e578896bf1.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_65mVpp_hu_b79b09d8021d5e7e.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1KHz-sin-65mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_80mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_80mVpp_hu_dc76963362af5581.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/100KHz/sine_100000Hz_80mVpp_hu_af9b4f6db964f5cf.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1KHz-sin-80mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h4 id=&#34;1mhz&#34;&gt;1MHz
+&lt;/h4&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/sine_1000000Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/sine_1000000Hz_20mVpp_hu_5f41bfcbcc839b0d.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/sine_1000000Hz_20mVpp_hu_e604d6f726ace075.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1MHz-sin-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/square_1000000Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/square_1000000Hz_20mVpp_hu_5a662e75d3f9fc6b.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/square_1000000Hz_20mVpp_hu_869aaffcb6881c46.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1MHz-square-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/triangle_1000000Hz_20mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/triangle_1000000Hz_20mVpp_hu_9b9a940fe53df848.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/triangle_1000000Hz_20mVpp_hu_a54b022a8756f35b.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1MHz-triangle-20mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/sine_1000000Hz_61mVpp.png&#34;
+	width=&#34;800&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/sine_1000000Hz_61mVpp_hu_413aedd0f6c91d42.png 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp4/1MHz/sine_1000000Hz_61mVpp_hu_38cc33ef76e9b681.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;1MHz-sin-61mVpp&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;h2 id=&#34;开源地址&#34;&gt;开源地址
 &lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Oshwhub&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Github&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;
