@@ -24,7 +24,7 @@
 &lt;li&gt;Gerber 文件&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;复刻说明&#34;&gt;复刻说明
-&lt;/h2&gt;&lt;h3 id=&#34;需要准备的工具&#34;&gt;需要准备的工具：
+&lt;/h2&gt;&lt;h3 id=&#34;需要准备的工具&#34;&gt;需要准备的工具
 &lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;焊接工具：热风枪或加热台，电烙铁，焊膏，助焊剂，镊子，放大镜，洗板水，纳米海绵（或其他清洁板子的用品）&lt;/li&gt;
 &lt;li&gt;测试工具：万用表，信号发生器，示波器&lt;/li&gt;
@@ -650,7 +650,12 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 &lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Oshwhub&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Github&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;项目日志&#34;&gt;项目日志
-&lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;&lt;code&gt;2026-11-23&lt;/code&gt;：通过CircuitJS仿真，验证了二级放大器的可行性。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-24&lt;/code&gt;：完成原理图与 PCB 设计。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-25&lt;/code&gt;：将 Gerber 文件发送至嘉立创打样，等待电路板到货。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-26&lt;/code&gt;：完成 BOM 表配单，等待器件到货。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-11-29&lt;/code&gt;：收到板子，完成焊接，开始第一次实验，但实验数据存在些许问题，待复测。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;2026-12-03&lt;/code&gt;：完成第二次实验，数据正常。&lt;/p&gt;
 &lt;h2 id=&#34;设计者&#34;&gt;设计者
 &lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/kitten-yyds-background-path.svg&#34;
 	
