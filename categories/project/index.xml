@@ -329,7 +329,7 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 	
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;gain_vs_amplitude_overlay&#34;
+		alt=&#34;gain-vs-amplitude-overlay&#34;
 	
 	
 &gt;
@@ -339,7 +339,7 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 	
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;transfer_characteristic&#34;
+		alt=&#34;transfer-characteristic&#34;
 	
 	
 &gt;&lt;/p&gt;
@@ -364,7 +364,7 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 	
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;frequency_response&#34;
+		alt=&#34;frequency-response&#34;
 	
 	
 &gt;
@@ -374,7 +374,7 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 	
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;passband_detail&#34;
+		alt=&#34;passband-detail&#34;
 	
 	
 &gt;&lt;/p&gt;
@@ -434,6 +434,45 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 &lt;li&gt;规定频带 100Hz-100KHz 内的 10 个实测频点，增益变化不到 0.09dB（约 1%），非常平坦，与放大倍率计算一节的推算一致。&lt;/li&gt;
 &lt;li&gt;高频端 −3dB 交越落在 500~700KHz 之间，对数频率坐标线性插值估计约 632KHz。该值明显低于按每级带宽（2.12MHz、2.65MHz）级联推算的 MHz 量级预期，可能原因：探头与线缆的容性负载挂在输出跟随器上压低了闭环带宽，24KΩ 反馈电阻与杂散电容形成的极点使单极点模型提前失效，且 53MHz 仅为典型值。632KHz 仍为指标上限的 6 倍以上，设计指标依然满足。&lt;/li&gt;
 &lt;li&gt;低频端直到 10Hz 增益仍未下降。需要注意的是，这不能说明隔直电容的低频截止——输入测量点 TP1 位于 C1 之后，隔直网络不在测量范围内。按 R3 = 100K、C1 = 10uF 计算，整板低频截止约 0.16Hz，远低于指标下限，无需实测验证。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;大信号失真实验&#34;&gt;大信号失真实验
+&lt;/h3&gt;&lt;p&gt;前两个实验验证了小信号下的增益特性，本实验把输入幅度推大，观察放大器何时失真。方法同实验一，改为两组定频扫幅：100KHz 扫 20&lt;del&gt;80mVpp（61 点），1MHz 扫 2&lt;/del&gt;61mVpp（60 点，超出指标频带，属扩展实验）。&lt;/p&gt;
+&lt;p&gt;实验结果如下图：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp3/large_signal_100kHz.svg&#34;
+	
+	
+	
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;large-signal-100kHz&#34;
+	
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp3/large_signal_1MHz.svg&#34;
+	
+	
+	
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;large-signal-1MHz&#34;
+	
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp3/waveform_comparison.svg&#34;
+	
+	
+	
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;waveform_comparison&#34;
+	
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;结果：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;100KHz 下，输入 ≤50mVpp 增益平坦；约 65mVpp 起输出出现削顶，−1dB 压缩位于实测输入约 72mVpp，此时输出摆幅约 30Vpp，贴近 ±15V 电源轨——这是输出摆幅限制导致的饱和失真，与芯片选型一节按 15V 输出核算的极限条件一致。&lt;/li&gt;
+&lt;li&gt;1MHz 下所有测量点波形均明显失真，无法建立线性参考，故不报告压缩点。失真主因是压摆率：1MHz、10Vpp 正弦所需斜率约 31V/µs，已超过 OPA1656 的 24V/µs，正弦被削成斜坡——选型一节的 SR 公式在此反面应验。&lt;/li&gt;
+&lt;li&gt;注意削顶波形的基波等效幅度（80mVpp 时约 34.4Vpp）大于实际摆幅（约 30.4Vpp），两者不能混用。图中残差为拟合残差，包含噪声与量化，不是 THD。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id=&#34;开源地址&#34;&gt;开源地址
 &lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Oshwhub&lt;/strong&gt;：还没发布，敬请期待~&lt;/p&gt;

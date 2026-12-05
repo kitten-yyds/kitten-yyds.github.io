@@ -306,6 +306,7 @@
       <ol>
         <li><a href="#增益与输入幅度的关系实验">增益与输入幅度的关系实验</a></li>
         <li><a href="#频率与增益关系实验">频率与增益关系实验</a></li>
+        <li><a href="#大信号失真实验">大信号失真实验</a></li>
       </ol>
     </li>
     <li><a href="#开源地址">开源地址</a></li>
@@ -696,7 +697,7 @@ $$<p>仅为要求输入电阻的约 1/300，分压衰减可以忽略。因此 10
 	
 	loading="lazy"
 	
-		alt="gain_vs_amplitude_overlay"
+		alt="gain-vs-amplitude-overlay"
 	
 	
 >
@@ -706,7 +707,7 @@ $$<p>仅为要求输入电阻的约 1/300，分压衰减可以忽略。因此 10
 	
 	loading="lazy"
 	
-		alt="transfer_characteristic"
+		alt="transfer-characteristic"
 	
 	
 ></p>
@@ -731,7 +732,7 @@ $$<p>仅为要求输入电阻的约 1/300，分压衰减可以忽略。因此 10
 	
 	loading="lazy"
 	
-		alt="frequency_response"
+		alt="frequency-response"
 	
 	
 >
@@ -741,7 +742,7 @@ $$<p>仅为要求输入电阻的约 1/300，分压衰减可以忽略。因此 10
 	
 	loading="lazy"
 	
-		alt="passband_detail"
+		alt="passband-detail"
 	
 	
 ></p>
@@ -801,6 +802,45 @@ $$<p>仅为要求输入电阻的约 1/300，分压衰减可以忽略。因此 10
 <li>规定频带 100Hz-100KHz 内的 10 个实测频点，增益变化不到 0.09dB（约 1%），非常平坦，与放大倍率计算一节的推算一致。</li>
 <li>高频端 −3dB 交越落在 500~700KHz 之间，对数频率坐标线性插值估计约 632KHz。该值明显低于按每级带宽（2.12MHz、2.65MHz）级联推算的 MHz 量级预期，可能原因：探头与线缆的容性负载挂在输出跟随器上压低了闭环带宽，24KΩ 反馈电阻与杂散电容形成的极点使单极点模型提前失效，且 53MHz 仅为典型值。632KHz 仍为指标上限的 6 倍以上，设计指标依然满足。</li>
 <li>低频端直到 10Hz 增益仍未下降。需要注意的是，这不能说明隔直电容的低频截止——输入测量点 TP1 位于 C1 之后，隔直网络不在测量范围内。按 R3 = 100K、C1 = 10uF 计算，整板低频截止约 0.16Hz，远低于指标下限，无需实测验证。</li>
+</ol>
+<h3 id="大信号失真实验">大信号失真实验
+</h3><p>前两个实验验证了小信号下的增益特性，本实验把输入幅度推大，观察放大器何时失真。方法同实验一，改为两组定频扫幅：100KHz 扫 20<del>80mVpp（61 点），1MHz 扫 2</del>61mVpp（60 点，超出指标频带，属扩展实验）。</p>
+<p>实验结果如下图：</p>
+<p><img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp3/large_signal_100kHz.svg"
+	
+	
+	
+	loading="lazy"
+	
+		alt="large-signal-100kHz"
+	
+	
+>
+<img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp3/large_signal_1MHz.svg"
+	
+	
+	
+	loading="lazy"
+	
+		alt="large-signal-1MHz"
+	
+	
+>
+<img src="/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp3/waveform_comparison.svg"
+	
+	
+	
+	loading="lazy"
+	
+		alt="waveform_comparison"
+	
+	
+></p>
+<p>结果：</p>
+<ol>
+<li>100KHz 下，输入 ≤50mVpp 增益平坦；约 65mVpp 起输出出现削顶，−1dB 压缩位于实测输入约 72mVpp，此时输出摆幅约 30Vpp，贴近 ±15V 电源轨——这是输出摆幅限制导致的饱和失真，与芯片选型一节按 15V 输出核算的极限条件一致。</li>
+<li>1MHz 下所有测量点波形均明显失真，无法建立线性参考，故不报告压缩点。失真主因是压摆率：1MHz、10Vpp 正弦所需斜率约 31V/µs，已超过 OPA1656 的 24V/µs，正弦被削成斜坡——选型一节的 SR 公式在此反面应验。</li>
+<li>注意削顶波形的基波等效幅度（80mVpp 时约 34.4Vpp）大于实际摆幅（约 30.4Vpp），两者不能混用。图中残差为拟合残差，包含噪声与量化，不是 THD。</li>
 </ol>
 <h2 id="开源地址">开源地址
 </h2><p><strong>Oshwhub</strong>：还没发布，敬请期待~</p>
