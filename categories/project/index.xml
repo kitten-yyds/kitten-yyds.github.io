@@ -296,7 +296,53 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 &lt;li&gt;板子上应留有清晰的丝印标注（信号名、测试点、电源极性），方便调试和测试。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;实验方法与结果&#34;&gt;实验方法与结果
-&lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;在这里，我将介绍如何使用信号发生器以及示波器来测试该板子的增益特性。同时将公布实验结果，供大家参考&lt;/p&gt;
+&lt;p&gt;实验仪器：AFG-2225 信号发生器 + SDS1202X-C 示波器
+接线：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;示波器：
+&lt;ul&gt;
+&lt;li&gt;CH1 -&amp;gt; PCB TP1&lt;/li&gt;
+&lt;li&gt;CH2 -&amp;gt; PCB OUT&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;信号源：
+&lt;ul&gt;
+&lt;li&gt;CH1 -&amp;gt; PCB IN&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;示波器输入阻抗设置为 1M，信号源输出阻抗设置为 High-Z。&lt;/p&gt;
+&lt;h3 id=&#34;增益与输入幅度的关系实验&#34;&gt;增益与输入幅度的关系实验
+&lt;/h3&gt;&lt;p&gt;该实验研究在不同的输入幅度下，放大器的增益特性。实验方法如下：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;设置信号发生器输出正弦波，直流偏置 0V，同时设置示波器两通道直流耦合输入。&lt;/li&gt;
+&lt;li&gt;固定频率为 100Hz，将发生器幅度从 2mVpp 到 50mVpp 逐点扫描，步进 1mVpp，共 49 个测量点。&lt;/li&gt;
+&lt;li&gt;每个幅度点等待信号稳定后，停止示波器采集，从同一次采集记录中读取 CH1 与 CH2 两路波形。&lt;/li&gt;
+&lt;li&gt;对两路波形做正弦拟合，提取幅度。增益 = 输出幅度 ÷ 示波器 CH1 输入幅度。需要注意的是，增益中的输入幅度数据来源于示波器 CH1 的实测值，而非信号发生器的请求值，因为信号发生器的输出幅度存在偏差。&lt;/li&gt;
+&lt;li&gt;换到 1KHz、10KHz、100KHz，重复步骤 2-4。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;实验结果如下图：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp1/gain_vs_amplitude_overlay.svg&#34;
+	
+	
+	
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;gain_vs_amplitude_overlay&#34;
+	
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/exp/exp1/transfer_characteristic.svg&#34;
+	
+	
+	
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;transfer_characteristic&#34;
+	
+	
+&gt;&lt;/p&gt;
 &lt;h2 id=&#34;照片&#34;&gt;照片
 &lt;/h2&gt;&lt;p&gt;敲键盘中，敬请期待~&lt;/p&gt;
 &lt;h2 id=&#34;开源地址&#34;&gt;开源地址
