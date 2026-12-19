@@ -14,7 +14,21 @@
         
         <guid>https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/</guid>
         <description>&lt;h2 id=&#34;项目介绍&#34;&gt;项目介绍
-&lt;/h2&gt;&lt;p&gt;项目的建立嘛，是因为学校的模拟电路课设。虽然仿真多少能够模拟电路的状态，但是我认为实践是检验真理的唯一标准，所以我决定自己动手做一个交流电压放大器。这个项目的目标是设计一个能够将输入的交流电压信号放大 500 倍的放大器，要求在 100Hz-100KHz 范围内工作，输入电阻 &amp;gt;= 50K，输出电阻 &amp;lt;= 1K。&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;项目的建立嘛，是因为学校的模拟电路课设。虽然仿真多少能够模拟电路的状态，但是我认为实践是检验真理的唯一标准，所以我决定自己动手做一个交流电压放大器。这个项目的目标是设计一个能够将输入的交流电压信号放大 500 倍的放大器，要求在 100Hz-100KHz 范围内工作，输入电阻 &amp;gt;= 50K，输出电阻 &amp;lt;= 1K。
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic1.jpg&#34;
+	width=&#34;4096&#34;
+	height=&#34;1844&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic1_hu_c8faadf7f22ffd25.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic1_hu_5194521e19ac5648.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;physical-pic1&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;222&#34;
+		data-flex-basis=&#34;533px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;h2 id=&#34;开源资料&#34;&gt;开源资料
 &lt;/h2&gt;&lt;p&gt;本项目开源以下资料：&lt;/p&gt;
 &lt;ul&gt;
@@ -644,6 +658,35 @@ $$&lt;p&gt;仅为要求输入电阻的约 1/300，分压衰减可以忽略。因
 		class=&#34;gallery-image&#34; 
 		data-flex-grow=&#34;166&#34;
 		data-flex-basis=&#34;400px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h2 id=&#34;图片&#34;&gt;图片
+&lt;/h2&gt;&lt;p&gt;&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic1.jpg&#34;
+	width=&#34;4096&#34;
+	height=&#34;1844&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic1_hu_c8faadf7f22ffd25.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic1_hu_5194521e19ac5648.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;physical-pic1&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;222&#34;
+		data-flex-basis=&#34;533px&#34;
+	
+&gt;
+&lt;img src=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic2.jpg&#34;
+	width=&#34;4096&#34;
+	height=&#34;1844&#34;
+	srcset=&#34;https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic2_hu_b8f4f1e582f19997.jpg 480w, https://kitten-yyds.github.io/p/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE500-%E5%80%8D%E4%BA%A4%E6%B5%81%E7%94%B5%E5%8E%8B%E6%94%BE%E5%A4%A7%E5%99%A8/physical-pic2_hu_23a2bcd95bc201fe.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;physical-pic2&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;222&#34;
+		data-flex-basis=&#34;533px&#34;
 	
 &gt;&lt;/p&gt;
 &lt;h2 id=&#34;开源地址&#34;&gt;开源地址
